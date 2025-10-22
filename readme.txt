@@ -11,7 +11,7 @@ SISTEMA DE GESTIÓN DE PRODUCTOS - CRUD CON ARRAYLIST
    - Bebida.java
 
 ----------------------------------------------------
-🧩 DESCRIPCIÓN GENERAL
+🧩 DESCRIPCIÓN GENERAL 
 ----------------------------------------------------
 Este proyecto implementa una pequeña aplicación de escritorio en Java
 para la gestión de productos, utilizando ventanas gráficas (`JOptionPane`).

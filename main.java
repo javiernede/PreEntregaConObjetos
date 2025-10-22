@@ -19,7 +19,7 @@ public class main {
         // Lista de productos "maestro"
         List<Producto> maestroProductos = new ArrayList<>();
 
-        boolean salir = false;
+        boolean salir = false; 
 
         while (!salir) {
             String opcion = JOptionPane.showInputDialog("""

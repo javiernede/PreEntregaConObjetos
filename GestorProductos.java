@@ -99,7 +99,7 @@ public class GestorProductos {
         p.setNombre(nuevoNombre); /*Llamo al metodo de clase, para setear el nombre del producto*/
         p.setPrecio(nuevoPrecio);
         p.setCantidadEnStock(nuevoStock);
-        p.setPorcentaje(nuevoPorcentaje);
+        p.setPorcentaje(nuevoPorcentaje); 
 
         if (p instanceof Bebida) {
             Bebida b = (Bebida) p;

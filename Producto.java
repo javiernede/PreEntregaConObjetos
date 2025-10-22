@@ -98,7 +98,7 @@ public class Producto {
 	}
 	 
 	
-	public static int getContadorProductos() {
+	public static int getContadorProductos() { 
 		return contadorProductos;
 	}
 
